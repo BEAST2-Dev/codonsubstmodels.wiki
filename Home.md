@@ -1,1 +1,7 @@
-Welcome to the codonmodels wiki!
+# Tutorial
+
+1. [GUI](https://github.com/BEAST2-Dev/codonmodels/wiki/Tutorial-GUI) 
+
+2. [XML](https://github.com/BEAST2-Dev/codonmodels/wiki/Tutorial-XML)
+
+3. [Analyzing the results]() 

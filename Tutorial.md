@@ -1,9 +1,9 @@
-# Codon Substitution Models Tutorial with BEAST 2.4.x
+# Codon Substitution Models Tutorial
 
 Walter Xie 
 2 November, 2017
 
-# Introduction
+## Introduction
 
 This tutorial introduces the BEAST 2 package for codon substitution models through a simple tutorial. 
 The tutorial involves understanding of models describing evolution at the codon level allowing 
@@ -12,13 +12,13 @@ the estimation of measures of the selective forces acting on proteins
 
 You will need the following software at your disposal:
 
-• BEAST, BEAUti, TreeAnnotator and other utility programs. 
+* BEAST, BEAUti, TreeAnnotator and other utility programs. 
 This tutorial is written for BEAST v2.4.x, which is available for download from [beast2.org](http://www.beast2.org/).
 
-• Tracer - this program is used to explore the output of BEAST (and other Bayesian MCMC programs). 
+* Tracer - this program is used to explore the output of BEAST (and other Bayesian MCMC programs). 
 It graphically and quantitively summarizes the distributions of continuous parameters and provides diagnostic information. At the time of writing, the current version is [v1.6](http://tree.bio.ed.ac.uk/software/).
 
-• FigTree - this is an application for displaying and printing molecular phylogenies, in particular those obtained using BEAST. At the time of writing, the current version is [v1.4.3](http://tree.bio.ed.ac.uk/software/).
+* FigTree - this is an application for displaying and printing molecular phylogenies, in particular those obtained using BEAST. At the time of writing, the current version is [v1.4.3](http://tree.bio.ed.ac.uk/software/).
 
 You also need a basic knowledge of using BEAST and BEAUti. The tutorials are available from [beast2.org/tutorials](http://www.beast2.org/tutorials/) or [Taming the BEAST](http://taming-the-beast.github.io/tutorials) website.
 

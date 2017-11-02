@@ -38,6 +38,7 @@ Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodel
 
 ![Partitions](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Partitions.png)
 
+The first thing to do is that we have to make sure the alignment is codon alignment, otherwise the xml will be invalid.
 Double click the selected partition `ca.codon` to open the `Alignment viewer`. These 6 taxa contain 2 humans, 2 chimpanzees and 2 gorillas. 
 The drop box in the bottom shows the genetic code used currently, which is `universal` as the default. 
 All codes are defined by the standard genetic code tables from [GenBank](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi).
@@ -50,10 +51,11 @@ The error message tells the first stop codon is found at the 32nd triplet.
 
 ![Stop Codon Error](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/StopCodonError.png)
 
-Change the genetic code 
+Change the genetic code to `vertebrateMitochondrial` for this example, and check the stop codon again.
 
+![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/GCvertebrate.png)
 
+![No Stop Codon](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png)
    
-
 
 

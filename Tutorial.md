@@ -78,13 +78,12 @@ We choose `F3X4` which is also the default value for the codon frequencies model
 The rest of models are using the same models in the standard BEAST analysis including the clock model. In this analysis we are going to leave the selection at the default value of a `strict molecular clock`.
 
 ### Priors
-In this exercise, we simply use `Coalescent Constant Population` as the tree prior, and keep the other priors as the default.  
+Then, we simply change the tree prior to `Coalescent Constant Population`, and keep the other priors as the default.  
 
 ![Priors](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Priors.png)
 
 ### Setting the MCMC options
+In this exercise, setting 500,000 for `Chain Length` and 1,000 for `Log Every` will be good enough to provide reasonable ESS. You can also rename the log to `m0.log` and tree log to `m0.trees`.
 
-
-
-
+![MCMC](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/MCMC.png)
 

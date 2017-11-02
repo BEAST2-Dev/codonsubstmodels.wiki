@@ -92,4 +92,4 @@ Save the xml in the end.
 
 ***
 
-Next page [XML]()
+Next -> [Tutorial - XML]()

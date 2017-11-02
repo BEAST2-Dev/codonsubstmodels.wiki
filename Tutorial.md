@@ -55,6 +55,6 @@ Change the genetic code to `vertebrateMitochondrial` for this example, and check
 
 ![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/GCvertebrate.png)
 
-<p align="center"><img src="https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png" width="600" alt="No Stop Codon"></p>   
+<p align="center"><img src="https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png" width="500" alt="No Stop Codon"></p>   
 
 

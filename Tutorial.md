@@ -22,21 +22,18 @@ It graphically and quantitively summarizes the distributions of continuous param
 
 You also need a basic knowledge of using BEAST and BEAUti. The tutorials are available from [beast2.org/tutorials](http://www.beast2.org/tutorials/) or [Taming the BEAST](http://taming-the-beast.github.io/tutorials) website.
 
-
 ## Installation
 
 The `CodonModels` package can be installed from BEAUti's package manager (`File => Manage Packages`), using the `Install/Upgrade` button. Please remember to restart the BEAUti after you install the CodonModels package.
 
 ![Package Manager](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/PackageManager.png)
 
-
 ## BEAUti
 
-The `CodonModels` template has to be used (`File => Template => CodonModels`) before you are going to setup an analysis from the BEAUti.
+The `CodonModels` template has to be used (`File => Template => CodonModels`) before you are going to setup an analysis from the BEAUti. Make sure the title of BEAUti on the top is changed to "CodonModels".
 
 ![Load Template](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/LoadTemplate.png)
 
-
-
+Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodels/blob/master/examples/codon.nex) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel.
 
 

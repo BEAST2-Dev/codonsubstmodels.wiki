@@ -34,8 +34,26 @@ The `CodonModels` template has to be used (`File => Template => CodonModels`) be
 
 ![Load Template](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/LoadTemplate.png)
 
-Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodels/raw/master/examples/codon.nex) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel. As you can see from the panel, this example dataset has 6 taxa, and 333 triplets. The data type is `codon`.
+Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodels/raw/master/examples/codon.nex) (click to download) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel. As you can see from the panel, this example dataset has 6 taxa and 333 triplets. The data type is `codon`. 
 
 ![Partitions](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Partitions.png)
+
+Double click the selected partition `ca.codon` to open the `Alignment viewer`. These 6 taxa contain 2 humans, 2 chimpanzees and 2 gorillas. 
+The drop box in the bottom shows the genetic code used currently, which is `universal` as the default. 
+All codes are defined by the standard genetic code tables from [GenBank](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi).
+It is obviously wrong, because many stop codons (*) can be found. 
+
+![Universal Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/GCuniversal.png)
+
+The easiest way to check is using the `Check Stop Codon` button. 
+The error message tells the first stop codon is found at the 32nd triplet.
+
+![Stop Codon Error](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/StopCodonError.png)
+
+Change the genetic code 
+
+
+   
+
 
 

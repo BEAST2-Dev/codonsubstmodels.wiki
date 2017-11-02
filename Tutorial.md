@@ -25,9 +25,8 @@ You also need a basic knowledge of using BEAST and BEAUti. The tutorials are ava
 
 ## Installation
 
-The _CodonModels_ package can be installed from BEAUti's package manager. 
-Open the package manager with `File => Manage Packages` in BEAUti. 
-Select the CodonModels package and install it using the `Install/Upgrade` button (Figure 2).
+The _CodonModels_ package can be installed from BEAUti's package manager (`File => Manage Packages`), using the `Install/Upgrade` button (Figure 1).
 
+![Package Manager](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/PackageManager.png)
 
 

@@ -34,6 +34,8 @@ The `CodonModels` template has to be used (`File => Template => CodonModels`) be
 
 ![Load Template](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/LoadTemplate.png)
 
-Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodels/blob/master/examples/codon.nex) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel.
+Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodels/raw/master/examples/codon.nex) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel. As you can see from the panel, this example dataset has 6 taxa, and 333 triplets. The data type is `codon`.
+
+![Partitions](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Partitions.png)
 
 

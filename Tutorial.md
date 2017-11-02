@@ -38,6 +38,7 @@ Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodel
 
 ![Partitions](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Partitions.png)
 
+### Choosing the genetic code
 The first thing to do is that we have to make sure the alignment is codon alignment, otherwise the xml will be invalid.
 Double click the selected partition `ca.codon` to open the `Alignment viewer`. These 6 taxa contain 2 humans, 2 chimpanzees and 2 gorillas. 
 The drop box in the bottom shows the genetic code used currently, which is `universal` as the default. 
@@ -57,6 +58,7 @@ Change the genetic code to `vertebrateMitochondrial` for this example, and check
 
 <p align="center"><img src="https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png" width="500" alt="No Stop Codon"></p>   
 
+### Setting the codon substitution model
 Now choose the `Site Model` panel to specify codon substitution model for your analysis.
 
 ![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/SiteModel.png)

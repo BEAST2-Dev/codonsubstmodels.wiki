@@ -87,3 +87,5 @@ In this exercise, setting 500,000 for `Chain Length` and 1,000 for `Log Every` w
 
 ![MCMC](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/MCMC.png)
 
+Save the xml in the end.
+

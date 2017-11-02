@@ -57,4 +57,6 @@ Change the genetic code to `vertebrateMitochondrial` for this example, and check
 
 <p align="center"><img src="https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png" width="500" alt="No Stop Codon"></p>   
 
+Now choose the `Site Model` panel to specify codon substitution model for your analysis.
 
+![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/SiteModel.png)

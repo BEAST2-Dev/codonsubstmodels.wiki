@@ -91,4 +91,4 @@ Save the xml in the end.
 
 ***
 
-Next -> [Tutorial - XML]()
+Next -> [BEAST](https://github.com/BEAST2-Dev/codonmodels/wiki/Tutorial-2:-BEAST)

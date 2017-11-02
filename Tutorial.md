@@ -5,7 +5,7 @@ Walter Xie
 
 ## Introduction
 
-This tutorial introduces the BEAST 2 package for codon substitution models through a simple tutorial. 
+This tutorial introduces the BEAST 2 [CodonModels](https://github.com/BEAST2-Dev/codonmodels) package for codon substitution models through a simple tutorial. 
 The tutorial involves understanding of models describing evolution at the codon level allowing 
 the estimation of measures of the selective forces acting on proteins 
 ([Kosiol et. al. 2000](https://academic.oup.com/mbe/article-abstract/24/7/1464/986344)). 
@@ -22,6 +22,12 @@ It graphically and quantitively summarizes the distributions of continuous param
 
 You also need a basic knowledge of using BEAST and BEAUti. The tutorials are available from [beast2.org/tutorials](http://www.beast2.org/tutorials/) or [Taming the BEAST](http://taming-the-beast.github.io/tutorials) website.
 
+
+## Installation
+
+The _CodonModels_ package can be installed from BEAUti's package manager. 
+Open the package manager with `File => Manage Packages` in BEAUti. 
+Select the CodonModels package and install it using the `Install/Upgrade` button (Figure 2).
 
 
 

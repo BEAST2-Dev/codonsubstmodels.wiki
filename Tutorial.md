@@ -34,6 +34,7 @@ The `CodonModels` template has to be used (`File => Template => CodonModels`) be
 
 ![Load Template](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/LoadTemplate.png)
 
+### Loading the NEXUS file
 Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodels/raw/master/examples/codon.nex) (click to download) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel. As you can see from the panel, this example dataset has 6 taxa and 333 triplets. The data type is `codon`. 
 
 ![Partitions](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Partitions.png)
@@ -60,5 +61,21 @@ Change the genetic code to `vertebrateMitochondrial` for this example, and check
 
 ### Setting the codon substitution model
 Now choose the `Site Model` panel to specify codon substitution model for your analysis.
+At the moment, only M0 is available, which is also known as GY94, first published by 
+[Goldman & Yang 1994](https://academic.oup.com/mbe/article-abstract/11/5/725/1008711), 
+and late designated to be one of the M-series (M0-M13) proposed by 
+[Yang et al. 2000](http://www.genetics.org/content/155/1/431.short).
+
+The type of equilibrium codon frequencies _π<sub>j</sub>_ consists of 
+"equal", "F1X4", "F3X4", and "F60/F61" 
+([Yang 2006](https://www.amazon.com/Computational-Molecular-Evolution-Oxford-Ecology/dp/0198567022/ref=ed_oe_p/102-1394520-6676140)). 
+We choose `F3X4` which is also the default value for the codon frequencies model.
 
 ![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/SiteModel.png)
+
+### Setting the clock model
+The rest of models are using the same models in the standard BEAST analysis including the clock model. In this analysis we are going to leave the selection at the default value of a `strict molecular clock`.
+
+### Priors
+
+

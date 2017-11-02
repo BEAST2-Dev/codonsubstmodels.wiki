@@ -49,13 +49,12 @@ It is obviously wrong, because many stop codons (*) can be found.
 The easiest way to check is using the `Check Stop Codon` button. 
 The error message tells the first stop codon is found at the 32nd triplet.
 
-![Stop Codon Error](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/StopCodonError.png)
+<img src="https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/StopCodonError.png" width="200" alter="Stop Codon Error">
 
 Change the genetic code to `vertebrateMitochondrial` for this example, and check the stop codon again.
 
 ![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/GCvertebrate.png)
 
-![No Stop Codon](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png)
+![No Stop Codon](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png?s=200)
    
-
 

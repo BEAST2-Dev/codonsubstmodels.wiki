@@ -1,7 +1,6 @@
 # Codon Substitution Models Tutorial
 
-Walter Xie 
-2 November, 2017
+Walter Xie (2 November, 2017)
 
 ## Introduction
 

@@ -6,6 +6,9 @@ You can also download a existing [log](https://github.com/BEAST2-Dev/codonmodels
 
 ![Tracer](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Tracer.png)
 
+Model 0 (M0) assumes one omega for all sites [(Goldman & Yang 1994)](https://academic.oup.com/mbe/article-abstract/11/5/725/1008711).
+The ratio of nonsynonymous substitution rate (dN) and synonymous substitution rate (dS) is a measure of selective pressure (ω = dN/dS). 
+For example, if nonsynonymous mutations are deleterious, purifying selection will reduce their fixation rate and dN/dS will be less than 1, whereas if nonsynonymous mutations are advantageous they will be fixed at a higher rate than synonymous mutations, and dN/dS will be greater than 1. A dN/dS ratio equal to one is consistent with neutral evolution. [(Bielawski & Yang 2005)](http://link.springer.com/content/pdf/10.1007/0-387-27733-1.pdf#page=111)
 
 ## More
 

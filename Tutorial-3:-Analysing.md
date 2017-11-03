@@ -7,6 +7,10 @@ You can also download a existing [log](https://github.com/BEAST2-Dev/codonmodels
 ![Tracer](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Tracer.png)
 
 
+## More
+
+More details are available from [BEAST2-Dev/codonmodels](https://github.com/BEAST2-Dev/codonmodels).
+
 ***
 
 

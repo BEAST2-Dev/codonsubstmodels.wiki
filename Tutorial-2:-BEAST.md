@@ -6,3 +6,4 @@ Note that there is some useful information at the start summarising data and mod
 
 At the end, an operator analysis is printed. The detail can be learnt from the "Running BEAST" section of [Divergence Dating Tutorial with BEAST 2.2.x](https://github.com/CompEvol/beast2/raw/master/doc/tutorials/DivergenceDating/DivergenceDatingTutorialv2.2.0.pdf).
 
+[BEAUti](https://github.com/BEAST2-Dev/codonmodels/wiki/Tutorial-1:-BEAUti) <- Previous & Next -> [Analysing](https://github.com/BEAST2-Dev/codonmodels/wiki/Tutorial-3:-Analysing)

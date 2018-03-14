@@ -12,7 +12,7 @@ the estimation of measures of the selective forces acting on proteins
 You will need the following software at your disposal:
 
 * BEAST, BEAUti, TreeAnnotator and other utility programs. 
-This tutorial is written for BEAST v2.4.x, which is available for download from [beast2.org](http://www.beast2.org/).
+This tutorial is written for BEAST v2.5.x, which is available for download from [beast2.org](http://www.beast2.org/).
 
 * Tracer - this program is used to explore the output of BEAST (and other Bayesian MCMC programs). 
 It graphically and quantitively summarizes the distributions of continuous parameters and provides diagnostic information. At the time of writing, the current version is [v1.6](http://tree.bio.ed.ac.uk/software/).

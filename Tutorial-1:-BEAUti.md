@@ -4,7 +4,7 @@ Walter Xie (2 November, 2017)
 
 ## Introduction
 
-This tutorial introduces the BEAST 2 [CodonModels](https://github.com/BEAST2-Dev/codonmodels) package for codon substitution models through a simple tutorial. 
+This tutorial introduces the BEAST 2 [CodonSubstModels](https://github.com/BEAST2-Dev/codonsubstmodels) package for codon substitution models through a simple tutorial. 
 The tutorial involves understanding of models describing evolution at the codon level allowing 
 the estimation of measures of the selective forces acting on proteins 
 ([Kosiol et. al. 2000](https://academic.oup.com/mbe/article-abstract/24/7/1464/986344)). 
@@ -23,20 +23,20 @@ You also need a basic knowledge of using BEAST and BEAUti. The tutorials are ava
 
 ## Installation
 
-The `CodonModels` package can be installed from BEAUti's package manager (`File => Manage Packages`), using the `Install/Upgrade` button. Please remember to restart the BEAUti after you install the CodonModels package.
+The `CodonSubstModels` package can be installed from BEAUti's package manager (`File => Manage Packages`), using the `Install/Upgrade` button. Please remember to restart the BEAUti after you install the CodonSubstModels package.
 
-![Package Manager](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/PackageManager.png)
+![Package Manager](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/PackageManager.png)
 
 ## BEAUti
 
-The `CodonModels` template has to be used (`File => Template => CodonModels`) before you are going to setup an analysis from the BEAUti. Make sure the title of BEAUti on the top is changed to "CodonModels".
+The `CodonSubstModels` template has to be used (`File => Template => CodonSubstModels`) before you are going to setup an analysis from the BEAUti. Make sure the title of BEAUti on the top is changed to "CodonSubstModels".
 
-![Load Template](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/LoadTemplate.png)
+![Load Template](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/LoadTemplate.png)
 
 ### Loading the NEXUS file
-Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonmodels/raw/master/examples/codon.nex) (click to download) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel. As you can see from the panel, this example dataset has 6 taxa and 333 triplets. The data type is `codon`. 
+Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonsubstmodels/raw/master/examples/codon.nex) (click to download) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel. As you can see from the panel, this example dataset has 6 taxa and 333 triplets. The data type is `codon`. 
 
-![Partitions](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Partitions.png)
+![Partitions](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/Partitions.png)
 
 ### Choosing the genetic code
 The first thing to do is that we have to make sure the alignment is codon alignment, otherwise the xml will be invalid.
@@ -45,18 +45,18 @@ The drop box in the bottom shows the genetic code used currently, which is `univ
 All codes are defined by the standard genetic code tables from [GenBank](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi).
 It is obviously wrong, because many stop codons (*) can be found. 
 
-![Universal Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/GCuniversal.png)
+![Universal Genetic Code](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/GCuniversal.png)
 
 The easiest way to check is using the `Check Stop Codon` button. 
 The error message tells the first stop codon is found at the 32nd triplet.
 
-<p align="center"><img src="https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/StopCodonError.png" width="600" alt="Stop Codon Error"></p>
+<p align="center"><img src="https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/StopCodonError.png" width="600" alt="Stop Codon Error"></p>
 
 Change the genetic code to `vertebrateMitochondrial` for this example, and check the stop codon again.
 
-![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/GCvertebrate.png)
+![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/GCvertebrate.png)
 
-<p align="center"><img src="https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/NoStopCodonInfo.png" width="500" alt="No Stop Codon"></p>   
+<p align="center"><img src="https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/NoStopCodonInfo.png" width="500" alt="No Stop Codon"></p>   
 
 ### Setting the codon substitution model
 Now choose the `Site Model` panel to specify codon substitution model for your analysis.
@@ -71,7 +71,7 @@ The type of equilibrium codon frequencies _π<sub>j</sub>_ consists of
 ([Yang 2006](https://www.amazon.com/Computational-Molecular-Evolution-Oxford-Ecology/dp/0198567022/ref=ed_oe_p/102-1394520-6676140)). 
 We choose `F3X4` which is also the default value for the codon frequencies model.
 
-![Codon Site Model](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/SiteModel.png)
+![Codon Site Model](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/SiteModel.png)
 
 ### Setting the clock model
 The rest of models are using the same models in the standard BEAST analysis including the clock model. In this analysis we are going to leave the selection at the default value of a `strict molecular clock`.
@@ -79,16 +79,16 @@ The rest of models are using the same models in the standard BEAST analysis incl
 ### Priors
 Then, we simply change the tree prior to `Coalescent Constant Population`, and keep the other priors as the default.  
 
-![Priors](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/Priors.png)
+![Priors](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/Priors.png)
 
 ### Setting the MCMC options
 In this exercise, setting 500,000 for `Chain Length` and 1,000 for `Log Every` will be good enough to provide reasonable ESS. You can also rename the log to `m0.log` and tree log to `m0.trees`.
 
-![MCMC](https://github.com/BEAST2-Dev/codonmodels/blob/master/figures/MCMC.png)
+![MCMC](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/MCMC.png)
 
 Save the xml in the end.
 
 
 ***
 
-Next -> [BEAST](https://github.com/BEAST2-Dev/codonmodels/wiki/Tutorial-2:-BEAST)
+Next -> [BEAST](https://github.com/BEAST2-Dev/codonsubstmodels/wiki/Tutorial-2:-BEAST)

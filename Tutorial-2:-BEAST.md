@@ -4,7 +4,7 @@ Now run BEAST and when it asks for an input file, provide your newly cre-ated XM
 
 Note that there is some useful information at the start of the screen log, which summarises data and model specification, such as the genetic code, codon usage, codon frequencies by usage, and the of equilibrium codon frequencies, etc. 
 
-At the end, an operator analysis is printed. The detail can be learnt from the "Running BEAST" section of [Divergence Dating Tutorial with BEAST 2.2.x](https://github.com/CompEvol/beast2/raw/master/doc/tutorials/DivergenceDating/DivergenceDatingTutorialv2.2.0.pdf).
+The other detail, such as operator performance, can be learnt from the "Running BEAST" section of [Divergence Dating Tutorial with BEAST 2.2.x](https://github.com/CompEvol/beast2/raw/master/doc/tutorials/DivergenceDating/DivergenceDatingTutorialv2.2.0.pdf).
 
 
 ***

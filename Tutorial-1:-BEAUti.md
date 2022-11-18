@@ -1,6 +1,6 @@
 # Codon Substitution Models Tutorial
 
-Walter Xie (2 November, 2017)
+Walter Xie (18 November, 2022)
 
 ## Introduction
 
@@ -12,10 +12,10 @@ the estimation of measures of the selective forces acting on proteins
 You will need the following software at your disposal:
 
 * BEAST, BEAUti, TreeAnnotator and other utility programs. 
-This tutorial is written for BEAST v2.5.x, which is available for download from [beast2.org](http://www.beast2.org/).
+This tutorial is written for BEAST v2.7.x, which is available for download from [beast2.org](http://www.beast2.org/).
 
 * Tracer - this program is used to explore the output of BEAST (and other Bayesian MCMC programs). 
-It graphically and quantitively summarizes the distributions of continuous parameters and provides diagnostic information. At the time of writing, the current version is [v1.6](http://tree.bio.ed.ac.uk/software/).
+It graphically and quantitively summarizes the distributions of continuous parameters and provides diagnostic information. At the time of writing, the current version is [v1.7](http://tree.bio.ed.ac.uk/software/).
 
 * FigTree - this is an application for displaying and printing molecular phylogenies, in particular those obtained using BEAST. At the time of writing, the current version is [v1.4.3](http://tree.bio.ed.ac.uk/software/).
 
@@ -34,29 +34,21 @@ The `CodonSubstModels` template has to be used (`File => Template => CodonSubstM
 ![Load Template](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/LoadTemplate.png)
 
 ### Loading the NEXUS file
-Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonsubstmodels/raw/master/examples/codon.nex) (click to download) from `File => Codon Alignment` or simply drag the file into the middle of `Partitions` panel. As you can see from the panel, this example dataset has 6 taxa and 333 triplets. The data type is `codon`. 
+Load the example NEXUS file [codon.nex](https://github.com/BEAST2-Dev/codonsubstmodels/raw/master/examples/codon.nex) (click to download) from `File => Codon Alignment`. 
+
+![Partitions](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/LoadAlignment.png)
+
+After you choose the file, there will be a pop-up menu to ask the genetic code. This dataset contains nucleotide sequences of 2 humans, 2 chimpanzees and 2 gorillas, so we need to choose `Vertebrate Mitochondrial`.
+
+<p align="center"><img src="https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/GeneticCode.png" width="600" alt="Genetic Code"></p>
+
+All codes are defined by the standard genetic code tables from [GenBank](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi).
+Please make sure you are selecting the correct genetic code, otherwise some sequences may incorrectly translate into stop codons (*). 
+As a consequence, it causes the exception in BEAST. 
+
+If the data is valid, you will see the partition appeared in the panel. This example dataset has 6 taxa and 333 triplets. The data type is `codon`. 
 
 ![Partitions](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/Partitions.png)
-
-### Choosing the genetic code
-The first thing to do is that we have to make sure the alignment is codon alignment, otherwise the xml will be invalid.
-Double click the selected partition `ca.codon` to open the `Alignment viewer`. These 6 taxa contain 2 humans, 2 chimpanzees and 2 gorillas. 
-The drop box in the bottom shows the genetic code used currently, which is `universal` as the default. 
-All codes are defined by the standard genetic code tables from [GenBank](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi).
-It is obviously wrong, because many stop codons (*) can be found. 
-
-![Universal Genetic Code](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/GCuniversal.png)
-
-The easiest way to check is using the `Check Stop Codon` button. 
-The error message tells the first stop codon is found at the 32nd triplet.
-
-<p align="center"><img src="https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/StopCodonError.png" width="600" alt="Stop Codon Error"></p>
-
-Change the genetic code to `vertebrateMitochondrial` for this example, and check the stop codon again.
-
-![Vertebrate Mitochondrial Genetic Code](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/GCvertebrate.png)
-
-<p align="center"><img src="https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/NoStopCodonInfo.png" width="500" alt="No Stop Codon"></p>   
 
 ### Setting the codon substitution model
 Now choose the `Site Model` panel to specify codon substitution model for your analysis.
@@ -69,7 +61,7 @@ We keep both `omega` and `kappa` the same as the default setting.
 The type of equilibrium codon frequencies _π<sub>j</sub>_ consists of 
 "equal", "F1X4", "F3X4", and "F60/F61" 
 ([Yang 2006](https://www.amazon.com/Computational-Molecular-Evolution-Oxford-Ecology/dp/0198567022/ref=ed_oe_p/102-1394520-6676140)). 
-We choose `F3X4` which is also the default value for the codon frequencies model.
+We choose `F60/F61` which is also the default value for the codon frequencies model.
 
 ![Codon Site Model](https://github.com/BEAST2-Dev/codonsubstmodels/blob/master/figures/SiteModel.png)
 
